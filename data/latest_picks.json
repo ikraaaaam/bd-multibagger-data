@@ -1,7 +1,7 @@
 [
   {
     "ticker": "BERGERPBL",
-    "ltp": 1452.0,
+    "ltp": 1520.0,
     "agents": [
       {
         "agent": "News Agent",
@@ -35,7 +35,7 @@
   },
   {
     "ticker": "GENEXIL",
-    "ltp": 28.7,
+    "ltp": 36.6,
     "agents": [
       {
         "agent": "News Agent",
@@ -69,7 +69,7 @@
   },
   {
     "ticker": "IBNSINA",
-    "ltp": 298.7,
+    "ltp": 300.0,
     "agents": [
       {
         "agent": "News Agent",
@@ -103,7 +103,7 @@
   },
   {
     "ticker": "MARICO",
-    "ltp": 2625.3,
+    "ltp": 2550.1,
     "agents": [
       {
         "agent": "News Agent",

@@ -1,4 +1,4 @@
-# SIP Portfolio AI Monthly Report - November 2026
+# SIP Portfolio AI Monthly Report - December 2026
 
 **Total Budget Available:** ৳8011.21
 
@@ -6,7 +6,7 @@
 
 > *Not financial advice, verify independently.*
 
-## BERGERPBL (LTP: ৳1452.0)
+## BERGERPBL (LTP: ৳1520.0)
 **📰 News Agent:** Agent failed to analyze news.
 
 **📊 Research Agent:** Agent failed to analyze fundamentals.
@@ -17,7 +17,7 @@
 
 ---
 
-## GENEXIL (LTP: ৳28.7)
+## GENEXIL (LTP: ৳36.6)
 **📰 News Agent:** Agent failed to analyze news.
 
 **📊 Research Agent:** Agent failed to analyze fundamentals.
@@ -28,7 +28,7 @@
 
 ---
 
-## IBNSINA (LTP: ৳298.7)
+## IBNSINA (LTP: ৳300.0)
 **📰 News Agent:** Agent failed to analyze news.
 
 **📊 Research Agent:** Agent failed to analyze fundamentals.
@@ -39,7 +39,7 @@
 
 ---
 
-## MARICO (LTP: ৳2625.3)
+## MARICO (LTP: ৳2550.1)
 **📰 News Agent:** Agent failed to analyze news.
 
 **📊 Research Agent:** Agent failed to analyze fundamentals.
